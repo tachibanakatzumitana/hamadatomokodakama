@@ -1,0 +1,2 @@
+# hamadatomokodakama
+hamadato kodakama
